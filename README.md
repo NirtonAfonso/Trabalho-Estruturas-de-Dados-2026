@@ -31,7 +31,7 @@ Cada trabalho possui três opções de tema. O aluno ou grupo deverá escolher *
 
 ## 2. Como Usar Este Repositório
 
-Este repositório é o ponto de partida oficial do trabalho. Ele não possui código base e não depende de PDF externo. Todo o enunciado, as regras, os exemplos e os critérios de avaliação estarão organizados na Wiki.
+Este repositório é o ponto de partida oficial do trabalho. Todo o enunciado, as regras, os exemplos e os critérios de avaliação estarão organizados na Wiki.
 
 Sugestão de leitura:
 
@@ -72,5 +72,5 @@ O barema disponível na Wiki é uma **referência inicial** para orientar o dese
 
 ## 5. Contato
 
-Professor/monitor: Nirton Afonso  
-E-mail: nirtonfilho@hotmail.com.br
+Professor: Nirton Afonso  
+E-mail: nirton.filho@unijorge.pro.br
