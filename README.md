@@ -64,7 +64,7 @@ Todas as orientações do trabalho estão publicadas na Wiki deste repositório.
 
 A data de entrega será ajustada futuramente com a turma. Por enquanto, considere que o trabalho será desenvolvido ao longo do semestre e que novas orientações poderão ser acrescentadas conforme o andamento das aulas.
 
-A forma de submissão também será confirmada posteriormente. A tendência é que a entrega seja realizada pelo Moodle, por formulário específico ou pelo envio do link do repositório GitHub do aluno/grupo.
+A forma de submissão também será confirmada posteriormente. A tendência é que a entrega seja realizada pelo envio do link do repositório GitHub do aluno/grupo.
 
 O barema disponível na Wiki é uma **referência inicial** para orientar o desenvolvimento. Ele poderá ser ajustado com o tempo, de acordo com o ritmo da disciplina, o andamento das aulas e os combinados feitos em sala.
 
